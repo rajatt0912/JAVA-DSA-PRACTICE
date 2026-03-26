@@ -1,0 +1,27 @@
+<link href="css/font-awesome.css" rel="stylesheet
+">
+<!--jQuery -->
+<script src="js/jquery.min.js"></script>
+<!----webfonts--->
+<link href='http://fonts.googleapis.com/
+css?family=Roboto:400,100,300,500,700,900'rel='
+stylesheet'type='text/css'>
+<!---//webfonts--->
+<!-- Bootstrap Core JavaScript -->
+<script src="js/bootstrap.min.js"></script>
+</head>
+<body id="login"><div class="login-logo">
+<a href="index.php">only Admin Can Login</a>
+</div>
+<h2 class="form-heading">login</h2>
+<div class="app-cam">
+<form method="post" action="myphp.php">
+<input type="text" class="text"
+name="email" value="E-mail address"
+onfocus="this.value = '';" onblur="if (this.
+value == '') {this.value = 'E-mail address';}">
+<input type="password"
+value="Password" name="password"
+onfocus="this.value = '';" onblur="if (this.
+value == '') {this.value = 'Password';}">
+
